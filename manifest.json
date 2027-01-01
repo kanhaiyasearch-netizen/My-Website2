@@ -1,0 +1,26 @@
+{
+  "name": "Krishakrish Apex Services",
+  "short_name": "Krishakrish Apex",
+  "description": "Digital, Banking, Aadhaar, PAN & Udyam Services Center — Barahiya, Lakhisarai, Bihar (Producer: Kanhaiya Kumar)",
+  "start_url": "/#home",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0d47a1",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
